@@ -1,0 +1,6 @@
+[oneAPI_Support_Headers_LTS]
+git-tree-sha1 = "66825b613a66e2a0892742588df9dd0712cc9606"
+
+    [[oneAPI_Support_Headers_LTS.download]]
+    sha256 = "84df06085c4ad168a2cb54f6620d70d79a8bb15aa3dbf3531d4ee832d8c5133d"
+    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Support_Headers_LTS_jll.jl/releases/download/oneAPI_Support_Headers_LTS-v2025.3.1+0/oneAPI_Support_Headers_LTS.v2025.3.1.any.tar.gz"
